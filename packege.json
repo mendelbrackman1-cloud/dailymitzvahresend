@@ -1,0 +1,10 @@
+{
+  "name": "base44-resend-reminders",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@base44/sdk": "^1.0.0",
+    "resend": "^3.0.0"
+  }
+}
